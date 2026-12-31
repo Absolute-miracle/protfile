@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmed Shaban | AI &amp; Data Automation Engineer</title>
+<meta name="claude:search" content="Portfolio of Ahmed Shaban, an AI and data automation engineer. Visitors read four business case studies (pricing, sales forecasting, customer churn, data cleaning) and find contact links. It looks like a clean lined notepad.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#FAF9F6;--rule:#E5E7EB;--card:#FFF;--ink:#18181B;--blue:#2563EB;--mark:#FEF08A;--muted:#6B7280;--quiet:#D1D5DB;
+--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--paper) repeating-linear-gradient(transparent 0 39px,var(--rule) 39px 40px);color:var(--ink);font:400 1rem/1.6 var(--sans);overflow-wrap:break-word}
+body:has(dialog[open]){overflow:hidden}
+.wrap{width:min(100% - 2rem,62rem);margin-inline:auto}
+header{padding-block:clamp(3rem,9vw,6.5rem) clamp(2.5rem,6vw,4rem)}
+h1{font-size:clamp(2.4rem,8vw,4.5rem);line-height:1.05;letter-spacing:-.03em}
+.role{font-weight:500;color:var(--muted);margin-top:.5rem}
+.pitch{font-size:clamp(1.15rem,2.6vw,1.55rem);line-height:1.5;max-width:36ch;margin-block:1.25rem 2rem}
+mark{background:linear-gradient(transparent 45%,var(--mark) 45% 92%,transparent 92%);color:inherit;padding-inline:.1em}
+h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:1.25rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.25rem;border:1px solid var(--ink);border-radius:2px;background:var(--card);color:var(--ink);font:500 1rem var(--sans);text-align:center;text-decoration:none;cursor:pointer}
+.primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.primary:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn:hover{filter:brightness(.95)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.grid{display:grid;gap:1.25rem}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem}}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem;padding:clamp(1.25rem,3vw,1.75rem);background:var(--card);border:1px solid var(--ink);border-radius:2px;box-shadow:5px 5px 0 var(--quiet)}
+.card h3{font-size:1.25rem;line-height:1.3}
+.badge{font:600 .85rem var(--mono);background:var(--mark);padding:.2rem .5rem}
+.card .btn{margin-top:auto;width:100%}
+dialog{width:min(100% - 1.5rem,40rem);max-height:min(90vh,90dvh);margin:auto;padding:0;border:1px solid var(--ink);border-radius:2px;background:var(--card);color:var(--ink);box-shadow:6px 6px 0 var(--ink);overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(24,24,27,.55)}
+.bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.75rem clamp(1rem,4vw,1.75rem);background:var(--card);border-bottom:1px solid var(--ink)}
+.bar h2{margin:0;font-size:1.2rem;line-height:1.3}
+.close{min-width:44px;min-height:44px}
+.body{display:grid;gap:1.25rem;padding:clamp(1rem,4vw,1.75rem)}
+.body h3{font-size:1rem}
+.impact{font-weight:500}
+.demo{aspect-ratio:16/9;display:grid;place-items:center;border:1px dashed var(--muted);background:var(--paper);color:var(--muted);text-align:center;padding:.5rem}
+.feed{display:grid;gap:1.25rem}
+.post{border:1px solid var(--quiet);border-radius:2px;overflow:hidden}
+.post img,.post video{display:block;width:100%;height:auto}
+.post figcaption{padding:.75rem 1rem;white-space:pre-wrap;border-top:1px solid var(--quiet)}
+[hidden]{display:none!important}
+#dash{padding-block:2rem 4rem;display:grid;gap:1.25rem}
+#dash .card{align-items:stretch}
+input,textarea{width:100%;min-height:44px;padding:.6rem;border:1px solid var(--quiet);border-radius:2px;font:400 1rem var(--sans);background:var(--card);color:var(--ink)}
+label{display:grid;gap:.25rem;font-size:.9rem;font-weight:500}
+.item{display:grid;gap:.5rem;border-top:1px solid var(--quiet);padding-top:.75rem}
+.item img,.item video{max-width:12rem;max-height:9rem}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
+.code{font:400 .85rem var(--mono);color:var(--muted);border-color:var(--quiet)}
+.code:hover{border-color:var(--muted);color:var(--ink)}
+.note{font-size:.75rem;color:var(--muted);text-align:center;margin-top:-.85rem}
+footer{margin-top:clamp(3.5rem,8vw,6rem);padding-block:2.5rem 3rem;border-top:1px solid var(--ink)}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Ahmed Shaban</h1>
+  <p class="role">AI &amp; Data Automation Engineer</p>
+  <p class="pitch">I build AI and data automation systems that help your business <mark>save time</mark>, cut costs, and sell faster.</p>
+  <a class="btn primary" href="#contact">Work With Me / Request a Project</a>
+</header>
+
+<main class="wrap">
+  <h2>Projects</h2>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="wrap" id="contact">
+  <h2>Tell me what takes too long in your business</h2>
+  <nav aria-label="Contact">
+    <a class="btn primary" data-link="whatsapp">WhatsApp</a>
+    <a class="btn" data-link="instagram">Instagram</a>
+    <a class="btn" data-link="tiktok">TikTok</a>
+    <a class="btn" data-link="github">GitHub</a>
+    <a class="btn" data-link="email">Email</a>
+  </nav>
+</footer>
+
+<section class="wrap" id="dash" hidden aria-label="Dashboard">
+  <form class="card" id="login">
+    <h2>Sign in</h2>
+    <label>Username<input id="user" autocomplete="username" required></label>
+    <label>Password<input id="pass" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary">Sign in</button>
+    <p id="login-error" role="alert"></p>
+  </form>
+  <div id="panel" class="grid" style="grid-template-columns:minmax(0,1fr)" hidden></div>
+</section>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <div class="bar">
+    <h2 id="m-title"></h2>
+    <button class="btn close" id="close" aria-label="Close">&#10005;</button>
+  </div>
+  <div class="body">
+    <section><h3>The problem</h3><p id="m-problem"></p></section>
+    <section><h3>The solution</h3><p id="m-solution"></p></section>
+    <section><h3>Business impact</h3><p class="impact"><mark id="m-impact"></mark></p></section>
+    <div class="feed" id="m-demo"></div>
+    <a class="btn primary" id="m-request">Request a Similar System</a>
+    <a class="btn code" id="m-code" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      View Source Code (Technical)
+    </a>
+    <p class="note">For developers &amp; technical teams.</p>
+  </div>
+</dialog>
+
+<script src="content.js"></script>
+<script>
+// Replace these placeholders with your real details.
+const CONTACT = {
+  whatsapp: "",   // digits only, with country code, e.g. 2010XXXXXXXX
+  instagram: "https://instagram.com/YOUR_HANDLE",
+  tiktok: "https://tiktok.com/@YOUR_HANDLE",
+  github: "https://github.com/YOUR_USERNAME",
+  email: "you@example.com"
+};
+
+// Media, links and contacts are edited from the dashboard (#DASH) and saved in content.js.
+let PROJECTS = [
+  {title: "Dynamic AI Pricing System", outcome: "Get a consistent price suggestion for each item in seconds.", badge: "~95% R² · 53,940 records",
+   problem: "Pricing by gut feeling is slow and inconsistent. Price too high and items sit; too low and you lose profit.",
+   solution: "You enter an item’s features in a simple web app and it suggests a price learned from past sales data. This demo uses a public diamond dataset.",
+   impact: "The model explains about 95% of the price differences between diamonds in the data.", repo: "", media: []},
+  {title: "Retail Sales & Inventory Forecasting", outcome: "Plan stock around expected demand instead of guesswork.", badge: "6-week forecast",
+   problem: "Too much stock ties up cash. Too little means empty shelves and lost sales.",
+   solution: "The system studies each store’s sales history, promotions and holidays, then combines several forecasting models. Built on the public Rossmann Store Sales dataset.",
+   impact: "Daily sales estimates up to six weeks ahead, to guide ordering and staffing.", repo: "", media: []},
+  {title: "Customer Churn & RFM Segmentation", outcome: "See which customers may leave and which matter most.", badge: "Risk + value groups",
+   problem: "Good customers often stop buying quietly, and you notice only after they are gone.",
+   solution: "It groups customers by how recently they bought, how often and how much, and flags those likely to stop.",
+   impact: "A focused list of who to contact first, so your offers go where they count.", repo: "", media: []},
+  {title: "Automated Data Cleaning & EDA Tool", outcome: "Turn messy spreadsheets into reports you can use.", badge: "Excel / CSV → report",
+   problem: "Duplicates, blanks and mixed formats make spreadsheets slow to fix by hand and hard to trust.",
+   solution: "You give it an Excel or CSV file. It applies clear cleaning rules and produces a tidy file with a summary report.",
+   impact: "Replaces repetitive manual cleanup with a repeatable process.", repo: "", media: []}
+];
+
+function applyContent(data) {
+  if (!data) return;
+  Object.assign(CONTACT, data.contact);
+  PROJECTS = data.projects.map((item, i) => ({...PROJECTS[i], ...item}));
+}
+applyContent(window.SITE_CONTENT);
+
+const $ = id => document.getElementById(id);
+const modal = $("modal");
+let links = {};
+
+function applyContacts() {
+  links = {
+    whatsapp: CONTACT.whatsapp ? `https://wa.me/${CONTACT.whatsapp}` : "#contact",
+    instagram: CONTACT.instagram,
+    tiktok: CONTACT.tiktok,
+    github: CONTACT.github,
+    email: `mailto:${CONTACT.email}`
+  };
+  document.querySelectorAll("[data-link]").forEach(a => {
+    a.href = links[a.dataset.link];
+    const external = a.getAttribute("href").startsWith("https://");
+    a.target = external ? "_blank" : "_self";
+    a.rel = "noopener";
+  });
+}
+
+function mediaElement(item, title) {
+  const media = document.createElement(item.type === "video" ? "video" : "img");
+  media.src = item.src;
+  if (item.type === "video") {
+    media.controls = media.playsInline = true;
+    media.preload = "metadata";
+  } else {
+    media.alt = `${title} screenshot`;
+    media.loading = "lazy";
+  }
+  return media;
+}
+
+function openProject(project) {
+  $("m-title").textContent = project.title;
+  $("m-problem").textContent = project.problem;
+  $("m-solution").textContent = project.solution;
+  $("m-impact").textContent = project.impact;
+  ["problem", "solution", "impact"].forEach(key => $(`m-${key}`).closest("section").hidden = !project[key]);
+  $("m-code").href = project.repo || CONTACT.github;
+
+  const posts = project.media.map(item => {
+    const post = document.createElement("figure");
+    post.className = "post";
+    post.append(mediaElement(item, project.title));
+    if (item.caption.trim()) {
+      const caption = document.createElement("figcaption");
+      caption.dir = "auto";
+      caption.textContent = item.caption;
+      post.append(caption);
+    }
+    return post;
+  });
+  if (!posts.length) {
+    const empty = document.createElement("div");
+    empty.className = "demo";
+    empty.textContent = "Demo preview coming soon";
+    posts.push(empty);
+  }
+  $("m-demo").replaceChildren(...posts);
+
+  const request = $("m-request");
+  if (CONTACT.whatsapp) {
+    const message = encodeURIComponent(`Hi Ahmed, I’m interested in a system like your ${project.title}.`);
+    request.href = `${links.whatsapp}?text=${message}`;
+    request.target = "_blank";
+    request.rel = "noopener";
+    request.onclick = null;
+  } else {
+    request.target = "_self";
+    request.href = "#contact";
+    request.onclick = () => modal.close();
+  }
+  modal.showModal();
+  modal.scrollTop = 0;
+}
+
+function renderGrid() {
+  $("grid").replaceChildren(...PROJECTS.map(project => {
+    const card = document.createElement("article");
+    card.className = "card";
+    [["h3", project.title], ["p", project.outcome], ["span", project.badge], ["button", "View Details"]].forEach(([tag, text]) => {
+      if (!text) return;
+      const el = document.createElement(tag);
+      el.textContent = text;
+      el.dir = "auto";
+      if (tag === "span") el.className = "badge";
+      if (tag === "button") {
+        el.className = "btn";
+        el.onclick = () => openProject(project);
+      }
+      card.append(el);
+    });
+    return card;
+  }));
+}
+
+// Autosave: the draft is kept in this browser with IndexedDB (large enough for photos).
+function draftStore(mode, action) {
+  return new Promise((resolve, reject) => {
+    const open = indexedDB.open("portfolio", 1);
+    open.onupgradeneeded = () => open.result.createObjectStore("draft");
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => {
+      const transaction = open.result.transaction("draft", mode);
+      const request = action(transaction.objectStore("draft"));
+      transaction.oncomplete = () => { open.result.close(); resolve(request.result); };
+      transaction.onabort = () => { open.result.close(); reject(transaction.error); };
+    };
+  });
+}
+
+let saveTimer;
+let saveStatus = "Changes are saved automatically in this browser.";
+function setStatus(text) {
+  saveStatus = text;
+  if ($("status")) $("status").textContent = text;
+}
+function changed() {
+  dirty = true;
+  setStatus("Saving...");
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async () => {
+    applyContacts();
+    renderGrid();
+    try {
+      await draftStore("readwrite", store => store.put({contact: CONTACT, projects: PROJECTS}, "site"));
+      dirty = false;
+      setStatus("Saved in this browser.");
+    } catch {
+      setStatus("Could not save here. Export content.js before closing.");
+    }
+  }, 400);
+}
+
+applyContacts();
+renderGrid();
+const ready = draftStore("readonly", store => store.get("site"))
+  .then(draft => { applyContent(draft); applyContacts(); renderGrid(); })
+  .catch(() => {});
+
+$("close").onclick = () => modal.close();
+modal.addEventListener("close", () => modal.querySelectorAll("video").forEach(v => v.pause()));
+modal.onclick = event => { if (event.target === modal) modal.close(); };
+
+// Dashboard. This login only hides the editor; it is not server security.
+// Editing here changes nothing for visitors until content.js is uploaded to your host.
+const LOGIN_HASH = "8922bf9d11915c381cd8dcec814b3cceab6f2f5d6a8744256ebf110935007f1e";
+let signedIn = false;
+let dirty = false;
+
+function route() {
+  const dash = location.hash.toUpperCase() === "#DASH";
+  $("dash").hidden = !dash;
+  document.querySelectorAll("body > header, body > main, body > footer").forEach(el => el.hidden = dash);
+  if (dash) modal.close();
+}
+addEventListener("hashchange", route);
+addEventListener("beforeunload", event => { if (dirty) event.preventDefault(); });
+route();
+
+$("login").onsubmit = async event => {
+  event.preventDefault();
+  const bytes = new TextEncoder().encode(`${$("user").value}:${$("pass").value}`);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  const hex = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (hex !== LOGIN_HASH) {
+    $("login-error").textContent = "Wrong username or password.";
+    return;
+  }
+  await ready;
+  signedIn = true;
+  $("login").hidden = true;
+  $("panel").hidden = false;
+  renderPanel();
+};
+
+function make(tag, props = {}, ...children) {
+  const el = Object.assign(document.createElement(tag), props);
+  el.append(...children);
+  return el;
+}
+
+function field(text, object, key, tag = "input") {
+  const input = make(tag, {value: object[key], dir: "auto"});
+  input.value = object[key] || "";
+  input.oninput = () => { object[key] = input.value.trim(); changed(); };
+  return make("label", {}, text, input);
+}
+
+// Shrink large photos so content.js stays light.
+async function readFile(file) {
+  if (file.type.startsWith("image/") && file.type !== "image/gif") {
+    const bitmap = await createImageBitmap(file);
+    const scale = Math.min(1, 1400 / bitmap.width);
+    const canvas = make("canvas", {width: bitmap.width * scale, height: bitmap.height * scale});
+    const context = canvas.getContext("2d");
+    context.fillStyle = "#fff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    return canvas.toDataURL("image/jpeg", 0.82);
+  }
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+// First click arms the button, second click confirms.
+function confirmButton(text, action) {
+  const button = make("button", {type: "button", className: "btn", textContent: text});
+  button.onclick = () => {
+    if (button.textContent === text) {
+      button.textContent = "Click again to confirm";
+      setTimeout(() => button.textContent = text, 4000);
+    } else action();
+  };
+  return button;
+}
+
+function mediaEditor(project, item, index) {
+  const list = project.media;
+  const button = (text, action) => make("button", {type: "button", className: "btn", textContent: text,
+    onclick: () => { action(); changed(); renderPanel(); }});
+  const move = step => {
+    const target = index + step;
+    if (target >= 0 && target < list.length) [list[index], list[target]] = [list[target], list[index]];
+  };
+  return make("div", {className: "item"},
+    mediaElement(item, project.title),
+    field("Caption (optional)", item, "caption", "textarea"),
+    make("div", {className: "row"},
+      button("Move up", () => move(-1)),
+      button("Move down", () => move(1)),
+      button("Delete", () => list.splice(index, 1))));
+}
+
+function projectEditor(project) {
+  const upload = make("input", {type: "file", accept: "image/*,video/mp4,video/webm", multiple: true});
+  upload.onchange = async () => {
+    for (const file of upload.files) {
+      const type = file.type.startsWith("video/") ? "video" : "image";
+      if (type === "video" && file.size > 8e6) {
+        notify(`${file.name} is over 8 MB. Upload it to your host and add its path below.`);
+        continue;
+      }
+      try {
+        project.media.push({type, src: await readFile(file), caption: ""});
+        changed();
+      } catch {
+        notify(`Could not read ${file.name}. Try a JPG, PNG or MP4 file.`);
+      }
+    }
+    renderPanel();
+  };
+  const path = make("input", {placeholder: "videos/demo.mp4 or https://..."});
+  const add = make("button", {type: "button", className: "btn", textContent: "Add path or link", onclick: () => {
+    const src = path.value.trim();
+    if (!src) return;
+    const type = /\.(mp4|webm)(\?|$)/i.test(src) ? "video" : "image";
+    project.media.push({type, src, caption: ""});
+    changed();
+    renderPanel();
+  }});
+  return make("div", {className: "card"},
+    make("h3", {textContent: project.title, dir: "auto"}),
+    field("Title", project, "title"),
+    field("Card summary (one line)", project, "outcome"),
+    field("Key metric badge", project, "badge"),
+    field("The problem", project, "problem", "textarea"),
+    field("The solution", project, "solution", "textarea"),
+    field("Business impact", project, "impact", "textarea"),
+    field("Source code link", project, "repo"),
+    ...project.media.map((item, i) => mediaEditor(project, item, i)),
+    make("label", {}, "Add photos or videos", upload),
+    path, add,
+    confirmButton("Delete project", () => {
+      PROJECTS.splice(PROJECTS.indexOf(project), 1);
+      changed();
+      renderPanel();
+    }));
+}
+
+function exportContent() {
+  const data = {contact: CONTACT, projects: PROJECTS};
+  const blob = new Blob([`window.SITE_CONTENT = ${JSON.stringify(data)};`], {type: "text/javascript"});
+  const link = make("a", {href: URL.createObjectURL(blob), download: "content.js"});
+  document.body.append(link);
+  link.click();
+  link.remove();
+}
+
+function notify(text) {
+  notices.push(text);
+}
+const notices = [];
+
+function renderPanel() {
+  if (!signedIn) return;
+  const scroll = scrollY;
+  $("panel").replaceChildren(
+    make("p", {role: "alert", textContent: notices.splice(0).join(" ")}),
+    make("p", {textContent: "Visitors see your changes only after you export content.js and upload it next to index.html. Export does not work inside the Claude preview."}),
+    make("p", {id: "status", role: "status", textContent: saveStatus}),
+    make("button", {className: "btn primary", textContent: "Export content.js", onclick: exportContent}),
+    make("div", {className: "card"}, make("h3", {textContent: "Contacts"}),
+      ...Object.keys(CONTACT).map(key => field(key, CONTACT, key))),
+    ...PROJECTS.map(projectEditor),
+    make("button", {className: "btn", textContent: "Add new project", onclick: () => {
+      PROJECTS.push({title: "New project", outcome: "", badge: "", problem: "", solution: "", impact: "", repo: "", media: []});
+      changed();
+      renderPanel();
+      $("panel").lastElementChild.previousElementSibling.previousElementSibling.scrollIntoView();
+    }}),
+    confirmButton("Discard browser draft", async () => {
+      clearTimeout(saveTimer);
+      await draftStore("readwrite", store => store.delete("site"));
+      dirty = false;
+      location.reload();
+    }));
+  scrollTo(0, scroll);
+}
+</script>
+</body>
+</html>
